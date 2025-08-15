@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONE Cook Book - Privacy-First Cooking App, No Tracking</title>
+    <meta name="description" content="ONE Cook Book - Your privacy-first iOS cooking companion. No tracking, no registration, no spam. Just thousands of recipes and cooking inspiration to make your cooking process easier and more enjoyable.">
+    <meta name="keywords" content="cooking, recipes, food, iOS cooking app, meal planning, culinary, kitchen, privacy, no tracking, no registration, cooking app without ads, iPhone app">
+    <meta name="author" content="Andrew Paul">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://one-cook-book.site/">
+    <meta property="og:title" content="ONE Cook Book - Make Cooking Easier">
+    <meta property="og:description" content="Your privacy-first iOS cooking companion. No tracking, no registration, no spam. Just thousands of recipes and cooking inspiration.">
+    <meta property="og:image" content="https://one-cook-book.site/assets/images/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://one-cook-book.site/">
+    <meta property="twitter:title" content="ONE Cook Book - Make Cooking Easier">
+    <meta property="twitter:description" content="Your privacy-first iOS cooking companion. No tracking, no registration, no spam. Just thousands of recipes and cooking inspiration.">
+    <meta property="twitter:image" content="https://one-cook-book.site/assets/images/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🍳</span>
+                <span class="logo-text">ONE Cook Book</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#download" class="nav-link">Download</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="privacy-policy.html" class="nav-link">Privacy</a>
+                <a href="terms-and-conditions.html" class="nav-link">Terms</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Make it easier for you<br>
+                    in the cooking<br>
+                    process
+                </h1>
+                <p class="hero-subtitle">
+                    Discover thousands of delicious recipes, step-by-step cooking instructions, 
+                    and culinary inspiration to transform your kitchen experience.
+                </p>
+                <div class="hero-highlights">
+                    <span class="highlight-tag">🚫 No tracking</span>
+                    <span class="highlight-tag">🚫 No registration</span>
+                    <span class="highlight-tag">🚫 No spam</span>
+                    <span class="highlight-tag">🚫 No crapware</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#download" class="btn btn-primary">
+                        <span class="btn-icon">📱</span>
+                        Download App
+                    </a>
+                    <a href="#features" class="btn btn-secondary">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="app-preview">
+                            <div class="app-header">
+                                <div class="search-bar">
+                                    <span class="search-icon">🔍</span>
+                                    <span class="search-text">Search recipes...</span>
+                                </div>
+                            </div>
+                            <div class="recipe-cards" id="recipe-cards">
+                                <div class="recipe-card">
+                                    <div class="recipe-image" id="recipe-card-1-image"></div>
+                                    <div class="recipe-info">
+                                        <h4 id="recipe-card-1-title">Loading...</h4>
+                                        <div class="recipe-tags">
+                                            <span class="tag" id="recipe-card-1-difficulty">Loading...</span>
+                                            <span class="tag" id="recipe-card-1-category">Loading...</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="recipe-card">
+                                    <div class="recipe-image" id="recipe-card-2-image"></div>
+                                    <div class="recipe-info">
+                                        <h4 id="recipe-card-2-title">Loading...</h4>
+                                        <div class="recipe-tags">
+                                            <span class="tag" id="recipe-card-2-difficulty">Loading...</span>
+                                            <span class="tag" id="recipe-card-2-category">Loading...</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose ONE Cook Book?</h2>
+                <p class="section-subtitle">
+                    Everything you need to become a better cook, all in one place
+                </p>
+            </div>
+            <div class="no-nonsense-section">
+                <h3 class="no-nonsense-title">🚫 What We DON'T Do</h3>
+                <div class="no-nonsense-grid">
+                    <div class="no-nonsense-item">
+                        <span class="no-nonsense-icon">📊</span>
+                        <h4>No Tracking</h4>
+                        <p>We don't track your browsing, collect personal data, or monitor your activity</p>
+                    </div>
+                    <div class="no-nonsense-item">
+                        <span class="no-nonsense-icon">📝</span>
+                        <h4>No Registration</h4>
+                        <p>No annoying sign-up forms, email verification, or mandatory accounts</p>
+                    </div>
+                    <div class="no-nonsense-item">
+                        <span class="no-nonsense-icon">📧</span>
+                        <h4>No Email Spam</h4>
+                        <p>No promotional emails, newsletters, or marketing messages</p>
+                    </div>
+                    <div class="no-nonsense-item">
+                        <span class="no-nonsense-icon">🔔</span>
+                        <h4>No Push Notifications</h4>
+                        <p>No annoying alerts, reminders, or intrusive notifications</p>
+                    </div>
+                    <div class="no-nonsense-item">
+                        <span class="no-nonsense-icon">🎯</span>
+                        <h4>No Mandatory Tutorials</h4>
+                        <p>No forced walkthroughs or tutorials - just start cooking immediately</p>
+                    </div>
+                    <div class="no-nonsense-item">
+                        <span class="no-nonsense-icon">💾</span>
+                        <h4>No Crapware</h4>
+                        <p>No bloatware, unnecessary features, or hidden costs</p>
+                    </div>
+                </div>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Smart Search</h3>
+                    <p>Find recipes quickly with our intelligent search that understands ingredients, cuisines, and cooking methods.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>User-Friendly</h3>
+                    <p>Clean, intuitive interface designed to make your cooking journey smooth and enjoyable.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Save Favorites</h3>
+                    <p>Build your personal recipe collection by saving your favorite dishes for quick access.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>Step-by-Step</h3>
+                    <p>Clear, detailed instructions with ingredient lists and measurements for perfect results every time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Global Cuisine</h3>
+                    <p>Explore recipes from around the world, from traditional dishes to modern fusion cuisine.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast & Reliable</h3>
+                    <p>Lightning-fast loading times and reliable performance, even with thousands of recipes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download">
+        <div class="container">
+            <div class="download-content">
+                <div class="download-text">
+                    <h2>Ready to Start Cooking?</h2>
+                    <p>
+                        Join thousands of home cooks who are already using ONE Cook Book 
+                        to discover new recipes and improve their culinary skills.
+                    </p>
+                    <div class="privacy-highlight">
+                        <span class="privacy-icon">🔒</span>
+                        <span class="privacy-text">100% Privacy-First • No Data Collection • No Tracking</span>
+                    </div>
+                    <div class="download-buttons">
+                        <a href="#" class="download-btn app-store">
+                            <img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-app-store.svg" 
+                                 alt="Download on the App Store" 
+                                 class="app-store-badge">
+                        </a>
+                    </div>
+                </div>
+                <div class="download-image">
+                    <div class="download-mockup">
+                        <div class="mockup-screen">
+                            <div class="mockup-content">
+                                <div class="mockup-recipe">
+                                    <div class="mockup-recipe-image" id="recipe-image"></div>
+                                    <div class="mockup-recipe-details">
+                                        <h4 id="recipe-title">Loading...</h4>
+                                        <p id="recipe-description">Loading recipe details...</p>
+                                        <div class="mockup-stats">
+                                            <span id="recipe-time">⏱️ Loading...</span>
+                                            <span id="recipe-difficulty">🔥 Loading...</span>
+                                            <span id="recipe-servings">👥 Loading...</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About ONE Cook Book</h2>
+                    <p>
+                        ONE Cook Book was created with a simple mission: to make cooking accessible, 
+                        enjoyable, and inspiring for everyone. Whether you're a seasoned chef or just 
+                        starting your culinary journey, our app provides the tools and inspiration 
+                        you need to create delicious meals.
+                    </p>
+                    <p>
+                        <strong>We believe in simplicity and privacy.</strong> No tracking, no data collection, 
+                        no annoying registrations, no spam emails, no push notifications, and no unnecessary 
+                        features. Just pure cooking inspiration when you need it.
+                    </p>
+                    <p>
+                        Our extensive recipe database includes dishes from around the world, 
+                        with detailed instructions, ingredient lists, and helpful tips to ensure 
+                        your cooking success. We believe that great food brings people together, 
+                        and we're here to help you create those memorable moments in your kitchen.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-label">Recipes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Categories</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Available</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-visual">
+                        <div class="visual-element">
+                            <span class="visual-icon">👨‍🍳</span>
+                            <p>Created by Andrew Paul</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🍳</span>
+                        <span class="logo-text">ONE Cook Book</span>
+                    </div>
+                    <p>Making cooking easier, one recipe at a time.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>App</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#download">Download</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-and-conditions.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:privacy-policy@one-cook-book.site">Privacy</a></li>
+                        <li><a href="mailto:terms-and-conditions@one-cook-book.site">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ONE Cook Book. All rights reserved. Created by Andrew Paul.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Fetch random recipe from MealDB API
+        async function loadRandomRecipe() {
+            try {
+                const response = await fetch('https://www.themealdb.com/api/json/v1/1/random.php');
+                const data = await response.json();
+                
+                if (data.meals && data.meals[0]) {
+                    const recipe = data.meals[0];
+                    
+                    // Update recipe title
+                    document.getElementById('recipe-title').textContent = recipe.strMeal;
+                    
+                    // Update recipe description (use category and area)
+                    const description = `${recipe.strCategory} • ${recipe.strArea}`;
+                    document.getElementById('recipe-description').textContent = description;
+                    
+                    // Update recipe image
+                    const recipeImage = document.getElementById('recipe-image');
+                    recipeImage.style.backgroundImage = `url(${recipe.strMealThumb})`;
+                    recipeImage.style.backgroundSize = 'cover';
+                    recipeImage.style.backgroundPosition = 'center';
+                    
+                    // Update recipe stats
+                    // Time - estimate based on complexity (random between 20-60 min)
+                    const estimatedTime = Math.floor(Math.random() * 40) + 20;
+                    document.getElementById('recipe-time').textContent = `⏱️ ${estimatedTime} min`;
+                    
+                    // Difficulty - random between Easy, Medium, Hard
+                    const difficulties = ['Easy', 'Medium', 'Hard'];
+                    const randomDifficulty = difficulties[Math.floor(Math.random() * difficulties.length)];
+                    document.getElementById('recipe-difficulty').textContent = `🔥 ${randomDifficulty}`;
+                    
+                    // Servings - random between 2-8
+                    const servings = Math.floor(Math.random() * 7) + 2;
+                    document.getElementById('recipe-servings').textContent = `👥 ${servings} servings`;
+                }
+            } catch (error) {
+                console.error('Error loading recipe:', error);
+                // Fallback to default content if API fails
+                document.getElementById('recipe-title').textContent = 'Classic Beef Burger';
+                document.getElementById('recipe-description').textContent = 'Juicy beef patty with fresh vegetables';
+                document.getElementById('recipe-time').textContent = '⏱️ 25 min';
+                document.getElementById('recipe-difficulty').textContent = '🔥 Medium';
+                document.getElementById('recipe-servings').textContent = '👥 4 servings';
+            }
+        }
+
+        // Fetch multiple random recipes for recipe cards
+        async function loadRecipeCards() {
+            try {
+                // Fetch 2 random recipes for the cards
+                const promises = [
+                    fetch('https://www.themealdb.com/api/json/v1/1/random.php'),
+                    fetch('https://www.themealdb.com/api/json/v1/1/random.php')
+                ];
+                
+                const responses = await Promise.all(promises);
+                const dataPromises = responses.map(response => response.json());
+                const dataArray = await Promise.all(dataPromises);
+                
+                // Update each recipe card
+                for (let i = 0; i < 2; i++) {
+                    if (dataArray[i].meals && dataArray[i].meals[0]) {
+                        const recipe = dataArray[i].meals[0];
+                        const cardNumber = i + 1;
+                        
+                        // Update recipe title
+                        document.getElementById(`recipe-card-${cardNumber}-title`).textContent = recipe.strMeal;
+                        
+                        // Update recipe image
+                        const recipeImage = document.getElementById(`recipe-card-${cardNumber}-image`);
+                        recipeImage.style.backgroundImage = `url(${recipe.strMealThumb})`;
+                        recipeImage.style.backgroundSize = 'cover';
+                        recipeImage.style.backgroundPosition = 'center';
+                        
+                        // Update recipe tags
+                        const difficulties = ['Easy', 'Medium', 'Hard'];
+                        const randomDifficulty = difficulties[Math.floor(Math.random() * difficulties.length)];
+                        document.getElementById(`recipe-card-${cardNumber}-difficulty`).textContent = randomDifficulty;
+                        document.getElementById(`recipe-card-${cardNumber}-category`).textContent = recipe.strCategory;
+                    }
+                }
+            } catch (error) {
+                console.error('Error loading recipe cards:', error);
+                // Fallback to default content if API fails
+                document.getElementById('recipe-card-1-title').textContent = 'Beef Steak';
+                document.getElementById('recipe-card-1-difficulty').textContent = 'Medium';
+                document.getElementById('recipe-card-1-category').textContent = 'Beef';
+                
+                document.getElementById('recipe-card-2-title').textContent = 'Chicken Curry';
+                document.getElementById('recipe-card-2-difficulty').textContent = 'Easy';
+                document.getElementById('recipe-card-2-category').textContent = 'Chicken';
+            }
+        }
+        
+        // Load recipes when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            loadRandomRecipe();
+            loadRecipeCards();
+        });
+        
+        // Refresh recipes every 30 seconds for variety
+        setInterval(() => {
+            loadRandomRecipe();
+            loadRecipeCards();
+        }, 30000);
+    </script>
+</body>
+</html>
